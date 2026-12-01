@@ -27,10 +27,10 @@
   },
   "dependencies": {
     "@spechtlabs/docs-kit": "github:SpechtLabs/docs-kit#v0.1.2",
-    "mermaid": "^12.4.0"
+    "mermaid": "^12.4.1"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.69.1",
+    "@rollup/rollup-linux-x64-gnu": "^4.69.2",
     "sass-embedded-linux-x64": "latest"
   },
   "scripts": {
