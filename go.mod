@@ -2,7 +2,7 @@ module github.com/spechtlabs/PROJECT_NAME
 
 go 1.27
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	charm.land/fang/v2 v2.1.0
