@@ -90,6 +90,9 @@ jobs:
           # contributors and releases sections.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Open every page in Chrome
+        run: mise run docs-check
+
       - name: Upload Artifacts
         # Only the deploy job consumes this, and it doesn't run on pull requests.
         if: github.event_name != 'pull_request'
